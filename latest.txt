@@ -1,15 +1,15 @@
-Relay                        G  C  I  B  S  F  
-wss://relay.mostro.network   ⬛ 🟩 🟩 🟩 🟩 ⬛ 
-wss://relay.camelus.app      ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://staging.yabu.me        ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://relay.agorist.space    ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://relay-rpi.edufeed.org  ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://relay.arx-ccn.com      ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://ribo.eu.nostria.app    ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://ribo.nostria.app       ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://articles.layer3.news   ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://relay.nostriot.com     ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ 
+Relay                        C  I  B  S  
+wss://relay.mostro.network   🟩 🟩 🟩 🟩 
+wss://relay.camelus.app      ⬜ ⬜ ⬜ ⬜ 
+wss://staging.yabu.me        ⬜ ⬜ ⬜ ⬜ 
+wss://relay.agorist.space    ⬜ ⬜ ⬜ ⬜ 
+wss://relay-rpi.edufeed.org  ⬜ ⬜ ⬜ ⬜ 
+wss://relay.arx-ccn.com      ⬜ ⬜ ⬜ ⬜ 
+wss://ribo.eu.nostria.app    ⬜ ⬜ ⬜ ⬜ 
+wss://ribo.nostria.app       ⬜ ⬜ ⬜ ⬜ 
+wss://articles.layer3.news   ⬜ ⬜ ⬜ ⬜ 
+wss://relay.nostriot.com     ⬜ ⬜ ⬜ ⬜ 
 
 all unblocked: lightspeed, goguardian_ai, lanschool, aristotlek12
 all error: symantec
-all blocked: securly, linewize, gaggle, content-keeper, palo, fortiguard, smoothwall, blocksi, dnsfilter, cleanbrowsing, sophos, deldao
+all blocked: goguardian, securly, linewize, gaggle, content-keeper, palo, fortiguard, smoothwall, blocksi, dnsfilter, cleanbrowsing, sophos, deldao, forcepoint
