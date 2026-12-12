@@ -2,13 +2,13 @@ Relay                        C  I  B  S  F
 wss://yabu.me                🟩 🟩 🟩 🟩 ⬛ 
 wss://relay.mostro.network   ⬜ ⬜ ⬜ ⬜ ⬛ 
 wss://relay.camelus.app      ⬜ ⬜ ⬜ ⬜ ⬛ 
+wss://staging.yabu.me        ⬜ ⬜ ⬜ ⬜ ⬛ 
 wss://relay.agorist.space    ⬜ ⬜ ⬜ ⬜ ⬛ 
 wss://relay-rpi.edufeed.org  ⬜ ⬜ ⬜ ⬜ ⬛ 
 wss://relay.arx-ccn.com      ⬜ ⬜ ⬜ ⬜ ⬛ 
 wss://ribo.eu.nostria.app    ⬜ ⬜ ⬜ ⬜ ⬛ 
 wss://rilo.nostria.app       ⬜ ⬜ ⬜ ⬜ ⬛ 
 wss://ribo.nostria.app       ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://articles.layer3.news   ⬜ ⬜ ⬜ ⬜ ⬛ 
 
 all unblocked: lightspeed, goguardian_ai, lanschool
 all error: gaggle, zscaler, cleanbrowsing, drewcotech-horizon, symantec
