@@ -1,15 +1,15 @@
-Relay                                   C  P  I  B  0  S  F  
-wss://yabu.me                           🟩 ⬛ 🟩 🟩 🟩 🟩 ⬛ 
-wss://relay.camelus.app                 ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://staging.yabu.me                   ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://relay.arx-ccn.com                 ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://articles.layer3.news              ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://relay-testnet.k8s.layer3.news     ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://nostr.self-determined.de          ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://x.kojira.io                       ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://relay.libernet.app                ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://ftp.halifax.rwth-aachen.de/nostr  ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ 
+Relay                        C  I  B  S  F  
+wss://yabu.me                🟩 🟩 🟩 🟩 ⬛ 
+wss://relay.mostro.network   ⬜ ⬜ ⬜ ⬜ ⬛ 
+wss://relay.camelus.app      ⬜ ⬜ ⬜ ⬜ ⬛ 
+wss://relay.agorist.space    ⬜ ⬜ ⬜ ⬜ ⬛ 
+wss://relay-rpi.edufeed.org  ⬜ ⬜ ⬜ ⬜ ⬛ 
+wss://relay.arx-ccn.com      ⬜ ⬜ ⬜ ⬜ ⬛ 
+wss://ribo.eu.nostria.app    ⬜ ⬜ ⬜ ⬜ ⬛ 
+wss://rilo.nostria.app       ⬜ ⬜ ⬜ ⬜ ⬛ 
+wss://ribo.nostria.app       ⬜ ⬜ ⬜ ⬜ ⬛ 
+wss://articles.layer3.news   ⬜ ⬜ ⬜ ⬜ ⬛ 
 
 all unblocked: lightspeed, goguardian_ai, lanschool
-all error: zscaler, cleanbrowsing, drewcotech-horizon, symantec
-all blocked: goguardian, securly, linewize, gaggle, content-keeper, fortiguard, smoothwall, aristotlek12, dnsfilter, sophos, deldao, barracuda
+all error: gaggle, zscaler, cleanbrowsing, drewcotech-horizon, symantec
+all blocked: goguardian, securly, linewize, content-keeper, palo, fortiguard, smoothwall, blocksi, aristotlek12, dnsfilter, sophos, deldao, barracuda
