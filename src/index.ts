@@ -42,8 +42,20 @@ function statusFrom(
   return "blocked";
 }
 
+// The filter API can't categorise a websocket URL: wss://google.com comes back
+// blocked or in error on most filters, where google.com is unblocked on nearly
+// all. Ask about the hostname instead.
+function hostnameOf(u: string) {
+  try {
+    const host = new URL(u).hostname;
+    if (host) return host;
+  } catch {}
+  return u.trim().replace(/\/+$/, "");
+}
+
 async function check(url: string) {
-  const res = await fetch(`${API_URL}?url=${encodeURIComponent(url)}`, {
+  const host = hostnameOf(url);
+  const res = await fetch(`${API_URL}?url=${encodeURIComponent(host)}`, {
     headers: { "X-API-Key": API_KEY },
   });
   if (!res.ok) throw new Error(`API ${res.status} for ${url}`);
