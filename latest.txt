@@ -1,15 +1,13 @@
-Relay                        C  I  B  S  F  
-wss://yabu.me                🟩 🟩 🟩 🟩 ⬛ 
-wss://relay.mostro.network   ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://relay.camelus.app      ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://staging.yabu.me        ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://relay.agorist.space    ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://relay-rpi.edufeed.org  ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://relay.arx-ccn.com      ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://ribo.eu.nostria.app    ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://rilo.nostria.app       ⬜ ⬜ ⬜ ⬜ ⬛ 
-wss://ribo.nostria.app       ⬜ ⬜ ⬜ ⬜ ⬛ 
+Relay                                   G  L  S  0  1  C  2  3  4  P  F  I  5  B  6  Z  A  D  7  8  9  E  H  J  K  
+wss://relay.ru.ac.th                    🟩 🟩 🟩 🟩 🟩 🟩 🟩 🟩 🟩 🟩 🟩 🟩 ⬛ 🟩 ⬛ 🟩 ⬛ ⬛ 🟩 🟩 🟩 🟩 🟩 🟩 🟩 
+wss://ftp.halifax.rwth-aachen.de/nostr  ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ 🟩 ⬜ 🟩 ⬜ ⬛ 🟩 ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ 
+wss://relay.dyne.org                    ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ 🟩 ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬛ ⬜ 
+wss://relay.artio.inf.unibe.ch          ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ 
+wss://relayone.soundhsa.com             ⬜ ⬜ ⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬛ ⬜ ⬛ ⬜ ⬜ ⬛ 
+wss://relay.fountain.fm                 ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬛ ⬜ ⬛ ⬛ ⬛ ⬛ ⬛ ⬛ ⬛ ⬛ ⬛ ⬜ ⬜ ⬜ ⬛ 
+wss://mls.akdeniz.edu.tr/nostr          ⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ 
+wss://relay.kilombino.com               ⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ ⬛ 
+wss://relay1.privkey.io                 ⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ 
+wss://strfry.bonsai.com                 ⬛ ⬜ ⬛ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ 
 
-all unblocked: lightspeed, goguardian_ai, lanschool
-all error: gaggle, zscaler, cleanbrowsing, drewcotech-horizon, symantec
-all blocked: goguardian, securly, linewize, content-keeper, palo, fortiguard, smoothwall, blocksi, aristotlek12, dnsfilter, sophos, deldao, barracuda
+all error: cleanbrowsing
