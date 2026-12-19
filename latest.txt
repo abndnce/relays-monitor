@@ -1,14 +1,14 @@
 Relay                                   G  L  S  0  C  1  2  3  P  F  I  4  B  5  Z  A  D  6  7  8  9  E  H  J  
-wss://relay.ru.ac.th                    🟩 🟩 🟩 🟩 🟩 🟩 🟩 🟩 🟩 🟩 🟩 ⬛ 🟩 ⬛ 🟩 ⬛ ⬛ 🟩 🟩 🟩 🟩 🟩 🟩 🟩 
-wss://ftp.halifax.rwth-aachen.de/nostr  ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ 🟩 ⬜ 🟩 ⬜ ⬛ 🟩 ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ 
-wss://relay.dyne.org                    ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ 🟥 🟩 ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬛ ⬜ 
-wss://relay.artio.inf.unibe.ch          ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ 🟥 ⬜ 
-wss://relayone.soundhsa.com             ⬜ ⬜ ⬛ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬛ ⬜ ⬛ ⬜ ⬜ ⬛ 
+wss://relay.ru.ac.th                    🟩 🟩 🟩 🟩 🟩 🟩 🟩 🟩 🟩 🟩 🟩 ⬛ 🟩 ⬛ 🟩 ⬛ ⬛ 🟩 🟩 🟩 🟩 🟩 🟥 🟩 
+wss://ftp.halifax.rwth-aachen.de/nostr  ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ 🟩 ⬜ 🟩 ⬜ ⬛ 🟩 ⬜ ⬜ ⬜ ⬜ ⬜ 🟥 ⬜ 
+wss://strfry.bonsai.com                 ⬛ ⬜ ⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ 🟩 ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ 🟩 ⬜ 
+wss://relay.dyne.org                    ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ 🟥 ⬜ 
+wss://relayone.soundhsa.com             ⬜ ⬜ ⬛ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬛ ⬜ ⬛ ⬜ 🟥 ⬛ 
+wss://relay.artio.inf.unibe.ch          ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ 🟥 ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ 🟥 ⬜ 
 wss://relay.fountain.fm                 ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬛ ⬜ ⬛ ⬛ ⬛ ⬛ ⬛ ⬛ ⬛ ⬛ ⬛ ⬜ ⬜ ⬜ ⬛ 
-wss://mls.akdeniz.edu.tr/nostr          ⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ 
+wss://mls.akdeniz.edu.tr/nostr          ⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ 🟥 ⬜ 
 wss://relay.kilombino.com               ⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ 🟥 ⬛ 
-wss://relay1.privkey.io                 ⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ 
-wss://strfry.bonsai.com                 ⬛ ⬜ ⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ ⬜ 
+wss://relay1.privkey.io                 ⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ 🟥 ⬛ 
 
 all unblocked: goguardian_ai
 all error: cleanbrowsing
